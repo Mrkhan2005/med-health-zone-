@@ -1,0 +1,6 @@
+{
+  "name": "MedHealthZone",
+  "description": "MedHealthZone is a clinical research platform that connects participants, research sites, sponsors, and research doctors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
